@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "awtrix-light",
-    "version": "4.0.2",
+    "version": "4.1.0",
     "news": {
+      "4.1.0": {
+        "en": "Added the message \"help\": a description of all messages for AI agents (e.g. pi-agent), and common.supportedMessages.help",
+        "de": "Nachricht „help“ hinzugefügt: Beschreibung aller Nachrichten für KI-Agenten (z. B. pi-agent) und common.supportedMessages.Help",
+        "ru": "Добавлено сообщение «help»: описание всех сообщений для агентов искусственного интеллекта (например, pi-agent) и common.supportedMessages.help",
+        "pt": "Adicionou a mensagem “help”: uma descrição de todas as mensagens dos agentes de IA (p. ex. pi-agent) e common.supportedMessages.help",
+        "nl": "Het bericht „help” toegevoegd: een beschrijving van alle berichten voor AI-agenten (bijv. pi-agent) en Common.SupportedMessages.help",
+        "fr": "Ajout du message « help » : description de tous les messages des agents IA (p.ex. pi-agent) et common.supportedMessages.help",
+        "it": "Aggiunto «help»: una descrizione di tutti i messaggi per gli agenti AI (ad es. pi-agent) e common.supportedmessages.help",
+        "es": "Añadió el mensaje «help»: una descripción de todos los mensajes de los agentes de IA (p. ej. pi-agent) y common.SupportedMessages.Help",
+        "pl": "Dodano komunikat „help”: opis wszystkich wiadomości dla agentów AI (np. pi-agent) oraz common.supportedMessages.help",
+        "uk": "Додано повідомлення «help»: опис всіх повідомлень для агентів AI (наприклад, pi-agent) та common.supportedMessages.help",
+        "zh-cn": "添加了 “帮助” 消息：对 AI 代理（例如 pi-agent）的所有消息的描述，以及 common.supportedMessages.Help"
+      },
       "4.0.2": {
         "en": "Adapter requires admin >= 7.8.23 now\nAdded EOL notice on startup",
         "de": "Adapter benötigt jetzt admin >= 7.8.23\nEOL-Hinweis beim Start hinzugefügt",
@@ -80,19 +93,6 @@
         "pl": "Ulepszona obsługa błędów, gdy adapter nie jest gotowy (start)\nDodano prędkość przewijania do aplikacji ekspertów\nDodano ikony dla własnych aplikacji w drzewie obiektów",
         "uk": "Поліпшення обробки помилок при переході адаптера не готовий (починання)\nДодано швидкість прокрутки до експертних додатків\nДодано іконки для користувацьких додатків в дереві об'єкта",
         "zh-cn": "适配器未准备好时改进错误处理( 启动)\n向专家应用程序添加滚动速度\n在对象树上添加自定义应用程序的图标"
-      },
-      "1.6.0": {
-        "en": "Updated recommended firmware version to 0.98\n\n* Updated dependencies",
-        "de": "Aktualisierte empfohlene Firmwareversion auf 0.98\n\n* Aktualisierte Abhängigkeiten",
-        "ru": "Обновленная рекомендуемая версия прошивки до 0,98\n\n* Обновленные зависимости",
-        "pt": "Versão de firmware recomendada atualizada para 0.98\n\n* Dependências atualizadas",
-        "nl": "Bijgewerkt aanbevolen firmware versie naar 0.98\n\n* Bijgewerkte afhankelijkheden",
-        "fr": "Mise à jour de la version firmware recommandée à 0.98\n\n* Dépendances actualisées",
-        "it": "Versione firmware consigliata aggiornata a 0.98\n\n# Dipendenze aggiornate",
-        "es": "Versión actualizada de firmware recomendada a 0.98\n\n* Dependencias actualizadas",
-        "pl": "Aktualizacja zalecanej wersji firmware do 0.98\n\n* Aktualizacja zależności",
-        "uk": "Оновлено рекомендовану версію мікропрограми до 0.98\n\nІм'я * Оновлені залежності",
-        "zh-cn": "最新推荐的固件版本为0.98\n\n* 《大会正式记录,第五十八届会议,补编第5号》(A/C.6/61/Rev.1)。 更新的依赖关系"
       }
     },
     "titleLang": {

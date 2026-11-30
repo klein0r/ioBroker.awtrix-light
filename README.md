@@ -50,7 +50,7 @@ Buy here: [Aliexpress.com](https://haus-auto.com/p/ali/UlanziTC001), here: [Amaz
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 4.1.0 (2026-11-30)
 
 * (@GermanBluefox) Added the message "help": a description of all messages for AI agents (e.g. pi-agent), and common.supportedMessages.help
 
@@ -74,11 +74,6 @@ Buy here: [Aliexpress.com](https://haus-auto.com/p/ali/UlanziTC001), here: [Amaz
 ### 3.0.0 (2025-10-21)
 
 * (@klein0r) admin 7.6.17 and js-controller 6.0.11 (or later) are required
-
-### 2.0.0 (2025-05-02)
-
-* (@klein0r) Added base object for expert apps to allow all options
-* (@klein0r) Added responsive design for admin config
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
