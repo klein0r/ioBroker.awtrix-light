@@ -10,7 +10,7 @@ updates:
     schedule:
       interval: 'cron'
       timezone: 'Europe/Berlin'
-      cronjob: '50 1 6 * *'
+      cronjob: '50 1 9 * *'
     open-pull-requests-limit: 20
     assignees:
       - 'klein0r'
@@ -37,7 +37,7 @@ updates:
     schedule:
       interval: 'cron'
       timezone: 'Europe/Berlin'
-      cronjob: '50 1 6 * *'
+      cronjob: '50 1 9 * *'
     open-pull-requests-limit: 15
     assignees:
       - 'klein0r'
