@@ -11,7 +11,7 @@ updates:
       interval: 'cron'
       timezone: 'Europe/Berlin'
       cronjob: '50 1 6 * *'
-    open-pull-requests-limit: 15
+    open-pull-requests-limit: 20
     assignees:
       - 'klein0r'
     versioning-strategy: 'increase'
